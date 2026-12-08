@@ -1,0 +1,1 @@
+Apothic Accessories Fix for NeoForge 1.21.1 · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/apothic-accessories-fix) · [Source](https://github.com/Drehverschluss/Apothic_Accessories_Fix) · [Report a bug](https://github.com/Drehverschluss/Apothic_Accessories_Fix/issues)
